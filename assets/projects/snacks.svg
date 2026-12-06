@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Yummy snacks: a sprinkled doughnut and a slice of pie">
+  <defs>
+    <linearGradient id="snack-dough" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0a868" />
+      <stop offset="1" stop-color="#c4874a" />
+    </linearGradient>
+    <linearGradient id="snack-glaze" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9a8d4" />
+      <stop offset="1" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="snack-filling" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c0392b" />
+      <stop offset="1" stop-color="#8e2424" />
+    </linearGradient>
+    <linearGradient id="snack-crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eab676" />
+      <stop offset="1" stop-color="#c98a4b" />
+    </linearGradient>
+    <mask id="snack-hole">
+      <rect width="400" height="300" fill="#ffffff" />
+      <circle cx="135" cy="178" r="30" fill="#000000" />
+    </mask>
+    <filter id="snack-shadow" x="-30%" y="-30%" width="165%" height="175%">
+      <feDropShadow dx="0" dy="14" stdDeviation="13" flood-color="#000000" flood-opacity="0.38" />
+    </filter>
+  </defs>
+
+  <g filter="url(#snack-shadow)">
+    <!-- Doughnut -->
+    <g mask="url(#snack-hole)">
+      <circle cx="135" cy="178" r="82" fill="url(#snack-dough)" />
+      <circle cx="135" cy="178" r="74" fill="url(#snack-glaze)" />
+      <path d="M84 142 a74 74 0 0 1 60 -34" fill="none" stroke="#fbcfe8" stroke-width="7" stroke-linecap="round" opacity="0.7" />
+
+      <!-- Sprinkles -->
+      <g stroke-linecap="round" stroke-width="5">
+        <line x1="86" y1="164" x2="96" y2="158" stroke="#fef08a" />
+        <line x1="108" y1="124" x2="118" y2="126" stroke="#93c5fd" />
+        <line x1="145" y1="112" x2="153" y2="119" stroke="#4ade80" />
+        <line x1="180" y1="140" x2="186" y2="149" stroke="#fef08a" />
+        <line x1="188" y1="186" x2="196" y2="190" stroke="#a5b4fc" />
+        <line x1="163" y1="222" x2="156" y2="229" stroke="#4ade80" />
+        <line x1="112" y1="222" x2="104" y2="228" stroke="#93c5fd" />
+        <line x1="90" y1="196" x2="82" y2="201" stroke="#fbcfe8" />
+        <line x1="128" y1="150" x2="136" y2="154" stroke="#a5b4fc" />
+      </g>
+    </g>
+
+    <!-- Pie slice plate -->
+    <ellipse cx="312" cy="250" rx="88" ry="16" fill="#c7d2e4" opacity="0.32" />
+
+    <!-- Pie slice -->
+    <g transform="rotate(4 312 200)">
+      <!-- filling -->
+      <path d="M312 116 L244 232 Q312 258 380 232 Z" fill="url(#snack-filling)" stroke="#7c1f1f" stroke-width="1.5" />
+      <path d="M312 140 L264 224 Q312 244 360 224 Z" fill="#c74444" opacity="0.55" />
+      <!-- crust rim -->
+      <path d="M240 238 Q312 270 384 238 L380 228 Q312 256 244 228 Z" fill="url(#snack-crust)" stroke="#b97c3f" stroke-width="2" />
+      <!-- highlights -->
+      <path d="M300 140 L270 206" stroke="#e26a6a" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+    </g>
+
+    <!-- Steam -->
+    <path d="M300 92 q7 -10 0 -20" fill="none" stroke="#dfe8f7" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+    <path d="M330 88 q7 -10 0 -20" fill="none" stroke="#dfe8f7" stroke-width="3" stroke-linecap="round" opacity="0.32" />
+  </g>
+</svg>

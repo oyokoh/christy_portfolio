@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Breakfast plate with toast and a fried egg beside a cup of coffee">
+  <defs>
+    <linearGradient id="bf-plate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fafd" />
+      <stop offset="1" stop-color="#dbe3f0" />
+    </linearGradient>
+    <linearGradient id="bf-toast" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9d79c" />
+      <stop offset="1" stop-color="#e8b061" />
+    </linearGradient>
+    <linearGradient id="bf-mug" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ee6a5e" />
+      <stop offset="1" stop-color="#b53b32" />
+    </linearGradient>
+    <filter id="bf-shadow" x="-30%" y="-25%" width="160%" height="165%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#000000" flood-opacity="0.32" />
+    </filter>
+  </defs>
+
+  <g filter="url(#bf-shadow)">
+    <!-- Plate -->
+    <ellipse cx="190" cy="236" rx="122" ry="32" fill="#c7d2e4" opacity="0.4" />
+    <ellipse cx="190" cy="228" rx="114" ry="28" fill="url(#bf-plate)" stroke="#c3cfe2" stroke-width="1.5" />
+    <ellipse cx="190" cy="224" rx="94" ry="20" fill="#eef3fb" />
+
+    <!-- Toast -->
+    <g transform="rotate(-9 158 184)">
+      <rect x="116" y="140" width="84" height="80" rx="16" fill="#b97c3f" />
+      <rect x="123" y="147" width="70" height="66" rx="11" fill="url(#bf-toast)" />
+      <rect x="143" y="162" width="32" height="26" rx="4" fill="#fff4c9" opacity="0.9" />
+      <circle cx="159" cy="202" r="3" fill="#c98a4b" opacity="0.55" />
+    </g>
+
+    <!-- Fried egg -->
+    <path d="M222 206 c-14 14 -40 16 -50 2 c-9 -13 0 -30 18 -35 c20 -6 42 -2 48 10 c5 10 -4 16 -16 23 z"
+          fill="#fffdf8" stroke="#e7ecf5" stroke-width="2" />
+    <circle cx="247" cy="200" r="16" fill="#f6b93b" />
+    <circle cx="242" cy="195" r="5" fill="#ffd979" opacity="0.8" />
+
+    <!-- Coffee mug -->
+    <g transform="rotate(4 318 182)">
+      <path d="M348 168 h9 a15 15 0 0 1 0 30 h-9" fill="none" stroke="#a8362e" stroke-width="7" />
+      <rect x="290" y="152" width="60" height="64" rx="13" fill="url(#bf-mug)" />
+      <rect x="290" y="152" width="60" height="14" rx="7" fill="#f7f9ff" opacity="0.2" />
+      <path d="M306 140 q7 -10 0 -20" fill="none" stroke="#dfe8f7" stroke-width="3" stroke-linecap="round" opacity="0.65" />
+      <path d="M322 140 q7 -10 0 -20" fill="none" stroke="#dfe8f7" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+      <path d="M338 140 q7 -10 0 -20" fill="none" stroke="#dfe8f7" stroke-width="3" stroke-linecap="round" opacity="0.35" />
+    </g>
+  </g>
+</svg>

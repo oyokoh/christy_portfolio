@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Resource management board with organised columns of tasks">
+  <defs>
+    <linearGradient id="rm-board" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbfcff" />
+      <stop offset="1" stop-color="#eef2f9" />
+    </linearGradient>
+    <filter id="rm-shadow" x="-30%" y="-30%" width="165%" height="175%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.34" />
+    </filter>
+    <filter id="rm-card-shadow" x="-50%" y="-50%" width="200%" height="220%">
+      <feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <g filter="url(#rm-shadow)">
+    <!-- Board -->
+    <rect x="88" y="58" width="224" height="186" rx="15" fill="url(#rm-board)" stroke="#d7dfee" stroke-width="1.5" />
+    <path d="M88 84 h224" stroke="#e2e8f3" stroke-width="1.5" />
+    <circle cx="104" cy="71" r="4" fill="#ff6b6b" opacity="0.8" />
+    <circle cx="118" cy="71" r="4" fill="#fbbf24" opacity="0.8" />
+    <circle cx="132" cy="71" r="4" fill="#4ade80" opacity="0.8" />
+    <rect x="256" y="66" width="42" height="9" rx="4.5" fill="#e2e8f3" />
+
+    <!-- Column headers -->
+    <rect x="104" y="98" width="52" height="7" rx="3.5" fill="#c3cee2" />
+    <rect x="174" y="98" width="52" height="7" rx="3.5" fill="#a78bfa" />
+    <rect x="244" y="98" width="52" height="7" rx="3.5" fill="#4ade80" />
+
+    <!-- Column 1 cards -->
+    <rect x="104" y="116" width="52" height="36" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="111" y="124" width="30" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="111" y="134" width="20" height="5" rx="2.5" fill="#eef2f9" />
+    <rect x="104" y="160" width="52" height="28" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="111" y="168" width="26" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="104" y="196" width="52" height="36" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="111" y="204" width="34" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="111" y="214" width="22" height="5" rx="2.5" fill="#eef2f9" />
+
+    <!-- Column 2 cards -->
+    <rect x="174" y="116" width="52" height="30" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="181" y="124" width="28" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="174" y="154" width="52" height="40" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="181" y="162" width="34" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="181" y="172" width="24" height="5" rx="2.5" fill="#eef2f9" />
+    <rect x="174" y="202" width="52" height="30" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="181" y="210" width="30" height="5" rx="2.5" fill="#dfe6f2" />
+
+    <!-- Column 3 cards -->
+    <rect x="244" y="116" width="52" height="34" rx="7" fill="#e4ecff" stroke="#b9ccff" />
+    <rect x="251" y="124" width="32" height="5" rx="2.5" fill="#b9ccff" />
+    <rect x="251" y="134" width="20" height="5" rx="2.5" fill="#cddafa" />
+    <rect x="244" y="158" width="52" height="28" rx="7" fill="#ffffff" stroke="#e2e8f3" />
+    <rect x="251" y="166" width="26" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="244" y="194" width="52" height="38" rx="7" fill="#e9f9ef" stroke="#b7ebc9" />
+    <rect x="251" y="202" width="30" height="5" rx="2.5" fill="#b7ebc9" />
+    <rect x="251" y="212" width="18" height="5" rx="2.5" fill="#d5f3e0" />
+  </g>
+
+  <!-- Card being moved -->
+  <g transform="rotate(-9 300 52)" filter="url(#rm-card-shadow)">
+    <rect x="262" y="30" width="76" height="44" rx="8" fill="#ffffff" stroke="#c9d6ef" stroke-width="1.5" />
+    <rect x="272" y="40" width="40" height="6" rx="3" fill="#a78bfa" />
+    <rect x="272" y="52" width="30" height="5" rx="2.5" fill="#dfe6f2" />
+    <rect x="272" y="61" width="22" height="5" rx="2.5" fill="#eef2f9" />
+  </g>
+</svg>
